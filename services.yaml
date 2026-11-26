@@ -86,8 +86,12 @@ cms:
 notification:
   repo: Mettaron/Notification
   db_port: 55007
+  # The texts of the messages; the contact and the language of a user, to tell it of its request for a private race
+  # (the events of game).
   keys:
     CMS_API_KEY: cms
+    AUTH_API_KEY: auth
+    ACCOUNT_API_KEY: account
 
 # Public site (registration, devlog, development progress) and later the game: frontends over front-api.
 front:
