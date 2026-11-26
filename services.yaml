@@ -44,6 +44,10 @@ groups:
 auth:
   repo: Mettaron/Auth
   db_port: 55001
+  # The warnings of inactivity of the profiles: by notification, in the language of the account.
+  keys:
+    ACCOUNT_API_KEY: account
+    NOTIFICATION_API_KEY: notification
 
 # Account data of Laba users (name, language, country), by the userId of auth.
 account:
