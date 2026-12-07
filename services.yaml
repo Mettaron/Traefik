@@ -69,6 +69,9 @@ front-api:
 game:
   repo: Mettaron/Game
   db_port: 55004
+  # When the members of a private race were last active, to give the race to an active one when its owner is gone.
+  keys:
+    AUTH_API_KEY: auth
 
 # The Solar System on an instance of game of its own (game: GAME_SOL_URL in .env.local), so its load is apart.
 game-sol:
