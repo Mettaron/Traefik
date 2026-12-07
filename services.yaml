@@ -64,6 +64,7 @@ front-api:
     CMS_API_KEY: cms
     GAME_API_KEY: game
     NOTIFICATION_API_KEY: notification
+    PAYMENT_API_KEY: payment
 
 # Galaxy-scale space game based on the Milky Way.
 game:
@@ -95,6 +96,12 @@ notification:
     CMS_API_KEY: cms
     AUTH_API_KEY: auth
     ACCOUNT_API_KEY: account
+
+# Payments of Laba (Stripe Checkout, its webhooks, refunds; Laba/Services/game/docs/races.md, stage 7): the events
+# of paid and refunded payments go to the services that sell (game: the requests for private races).
+payment:
+  repo: Mettaron/Payment
+  db_port: 55008
 
 # Public site (registration, devlog, development progress) and later the game: frontends over front-api.
 front:
