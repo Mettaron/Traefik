@@ -124,3 +124,9 @@ front:
 front-game:
   repo: Mettaron/FrontGame
   dir: Frontends
+
+# The admin of Laba (Laba/Services/admin-api/docs/admin.md): shadcn-admin (Vite + React + TanStack Router), /api of
+# its host goes to admin-api.
+admin:
+  repo: Mettaron/Admin
+  dir: Frontends
