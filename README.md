@@ -4,11 +4,10 @@
 реєстр сервісів `services.yaml` і команди, що клонують та піднімають сервіси.
 
 ```
-Laba/
+Laba/                           # окремий репозиторій: docs/ (спільна документація), PROGRESS.md, CLAUDE.md
 ├── Traefik/                    # цей репозиторій
 │   ├── Makefile                # усі команди
-│   ├── AGENTS.md, CLAUDE.md    # правила для AI-асистента: карта Laba і правила цього репо
-│                               # (`make claude-md` підключає їх до всього Laba/ через Laba/CLAUDE.md)
+│   ├── AGENTS.md, CLAUDE.md    # правила для AI-асистента щодо цього репо
 │   ├── services.yaml           # реєстр сервісів (закомічений)
 │   ├── services.local.yaml     # особисті гілки й ключі (gitignored), див. .example
 │   ├── bin/                    # svc-field, svc-secret, gen-traefik (+ registry.py)
@@ -17,7 +16,7 @@ Laba/
 │   ├── dynamic/                # спільні middleware + згенеровані fallback-роутери
 │   └── generated/              # згенеровані aliases Traefik (gitignored)
 ├── Services/<service>/         # сервіси, створені з template-symfony-service
-├── Frontends/<name>/           # фронтенди (`dir: Frontends` у реєстрі), напр. front — сайт і гра
+├── Frontends/<name>/           # фронтенди (`dir: Frontends` у реєстрі): front — сайт, front-game — гра, admin — адмінка
 └── Bundles/                    # бандли
 ```
 
@@ -29,7 +28,6 @@ Laba/
 ```bash
 cp services.local.yaml.example services.local.yaml   # перелічи потрібні сервіси (і гілки)
 make run                                              # clone того, чого ще нема + up
-make claude-md                                        # один раз: правила AI-асистента для всього Laba/
 ```
 
 - Traefik: http://traefik.localhost:8080/dashboard/
@@ -59,7 +57,6 @@ make claude-md                                        # один раз: пра�
 | `make status` | стан усіх репозиторіїв Laba: незакомічене, не запушене, комітів після останнього тегу |
 | `make secrets` | пише міжсервісні API-ключі в `.env.local` сервісів |
 | `make rekey SERVICE=x` | після зміни `api_keys` сервісу `x` — оновлює `.env.local` його і тих, хто його викликає |
-| `make claude-md` | створює `Laba/CLAUDE.md` з `@Traefik/AGENTS.md`: Claude Code підхоплює його в кожному репозиторії під `Laba/` |
 
 ## Реєстр сервісів
 
