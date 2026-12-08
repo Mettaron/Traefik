@@ -105,7 +105,7 @@ payment:
 
 # The backend of the admin (Laba/Services/admin-api/docs/admin.md): admins, their roles and permissions, the audit of
 # their actions; the login through auth (ROLE_AUTH_CHECK_PASSWORD) with a code by notification; calls the admin API of
-# the other services (game: ROLE_GAME_ADMIN, cms: ROLE_CMS_ADMIN).
+# the other services (game: ROLE_GAME_ADMIN, cms: ROLE_CMS_ADMIN, payment: ROLE_PAYMENTS_ADMIN).
 admin-api:
   repo: Mettaron/AdminApi
   db_port: 55009
@@ -114,6 +114,7 @@ admin-api:
     NOTIFICATION_API_KEY: notification
     GAME_API_KEY: game
     CMS_API_KEY: cms
+    PAYMENT_API_KEY: payment
 
 # Public site (registration, devlog, development progress) and later the game: frontends over front-api.
 front:
